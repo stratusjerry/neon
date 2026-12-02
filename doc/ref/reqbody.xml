@@ -80,7 +80,7 @@ from the beginning of the file).</para>
 	<para>The <function>ne_set_request_body_provider</function>
 	function can be used to include a message body with a request
 	which is provided by a callback function. The body length
-	passed in the <parameter>length</parameter> paramater must be
+	passed in the <parameter>length</parameter> parameter must be
 	positive, or if a chunked request body is required, as covered
 	below, <literal>-1</literal> can be used.</para>
 

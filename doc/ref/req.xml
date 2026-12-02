@@ -52,7 +52,7 @@
 <para>The <parameter>target</parameter> string used must conform to
 the <literal>request-target</literal> definition given in <ulink
 url="https://www.rfc-editor.org/rfc/rfc9112">RFC 9112</ulink>. Usually
-this will take the <literal>abolute-path</literal> form, which
+this will take the <literal>absolute-path</literal> form, which
 optionally includes a query string.</para>
 
 	<para>To <emphasis>dispatch</emphasis> a request, and process the response, the
@@ -159,7 +159,7 @@ returns a pointer to a request object (and never &null;).</para>
 	  </varlistentry>
 	  <varlistentry><term><errorcode>NE_REDIRECT</errorcode></term>
 	    <listitem>
-	      <simpara>A valid redirect was retuerned. <emphasis>Note:</emphasis> Only returned if redirect handling is registered for the session using <xref linkend="ne_redirect_register"/>.</simpara>
+	      <simpara>A valid redirect was returned. <emphasis>Note:</emphasis> Only returned if redirect handling is registered for the session using <xref linkend="ne_redirect_register"/>.</simpara>
 	    </listitem>
 	  </varlistentry>
 	</variablelist>

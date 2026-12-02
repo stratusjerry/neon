@@ -70,7 +70,7 @@ verification algorithm are present in the neon test suite.
 ## Control character insertion in error messages
 
 Where error messages (as returned by `ne_get_error()`) contain data supplied by
-the server, the untrusted data is sanitised to remove both control characters
+the server, the untrusted data is sanitized to remove both control characters
 and non-ASCII characters. This prevents any attacks where such error messages
 are exposed to the user and can potentially distort the presentation of the
 interface (for example, through the use of a carriage return character in a
